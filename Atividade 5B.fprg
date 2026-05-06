@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Atividade 5B"/>
+        <attribute name="authors" value="gabriela.clirmao"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-05 08:21:17 "/>
+        <attribute name="created" value="Z2FicmllbGEuY2xpcm1hbztTQU4wNzE3NDg2VzExLTE7MjAyNi0wNS0wNTsiMDc6NDk6NDggIjszNjkz"/>
+        <attribute name="edited" value="Z2FicmllbGEuY2xpcm1hbztTQU4wNzE3NDg2VzExLTE7MjAyNi0wNS0wNTsiMDg6MjE6MTcgIjsxOzM3ODg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="vendas" type="Real" array="False" size=""/>
+            <declare name="total" type="Real" array="False" size=""/>
+            <declare name="quant" type="Integer" array="False" size=""/>
+            <declare name="media" type="Real" array="False" size=""/>
+            <assign variable="total" expression="0"/>
+            <assign variable="quant" expression="0"/>
+            <output expression="&quot;Digite o valor da venda:&quot; &amp; ToChar(10)&amp; &quot;(0 para encerrar)&quot;" newline="True"/>
+            <input variable="vendas"/>
+            <while expression="vendas &lt;&gt; 0">
+                <assign variable="total" expression="total + vendas"/>
+                <assign variable="quant" expression="quant + 1"/>
+                <output expression="&quot;Digite o valor da venda:&quot; &amp; ToChar(10)&amp; &quot;(0 para encerrar)&quot;" newline="True"/>
+                <input variable="vendas"/>
+            </while>
+            <assign variable="media" expression="total / quant"/>
+            <output expression="&quot;Total vendido em R$&quot; &amp; total &amp; ToChar(10) &amp; &quot;Quantidade de vendas:&quot; &amp; quant &amp; ToChar(10) &amp; &quot;M&#233;dia de valor vendido em R$&quot; &amp; media" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
